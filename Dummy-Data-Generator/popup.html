@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Quick Dummy Data</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <h1>Generate Dummy Data</h1>
+      <small>Generate JSON / CSV / SQL</small>
+    </header>
+
+    <section class="controls">
+      <label class="row">
+        <span>Dataset</span>
+        <select id="dataset-select">
+          <option value="student">Student</option>
+          <option value="user">User</option>
+          <option value="product">Product</option>
+          <option value="message">Message</option>
+        </select>
+      </label>
+
+      <label class="row">
+        <span>Output</span>
+        <select id="format-select">
+          <option value="json">JSON</option>
+          <option value="csv">CSV</option>
+          <option value="sql">SQL Insert</option>
+          <option value="text">Plain Text</option>
+        </select>
+      </label>
+
+      <label class="row">
+        <span>Count</span>
+        <input id="count-input" type="number" value="5" min="1" max="500" />
+      </label>
+
+      <div class="presets">
+        <button id="select-all">Select All</button>
+        <button id="deselect-all">Deselect All</button>
+      </div>
+    </section>
+
+    <section id="fields-section" class="fields">
+      <!-- toggles injected here -->
+    </section>
+
+    <section class="actions">
+      <button id="generate-btn" class="primary">Generate</button>
+      <button id="copy-btn">Copy</button>
+      <button id="download-btn">Download</button>
+    </section>
+
+    <section class="output">
+      <pre id="output-box" readonly></pre>
+    </section>
+
+    <footer>
+      <small>Saved preferences are stored locally.</small>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+
+</html>
